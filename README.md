@@ -70,11 +70,3 @@ Run notebooks in numerical order from 01 through 09. Notebook 09 also trains a c
 ## Output
 
 Notebooks save metrics under `outputs/metrics/`. Create this directory automatically by running the relevant notebook. Output metrics are generated from your own run; do not copy unverified example numbers.
-
-## Troubleshooting
-
-- **Workbook not found:** check the file path and `DATA_PATH` cell.
-- **Worksheet not found:** confirm the sheet is named `Data`.
-- **Missing columns:** check `price_etb` and, for notebook 01, `size_sqm`.
-- **MLP/SVR slow:** reduce the parameter grid or run fewer CV configurations for a first experiment.
-- **PowerShell activation blocked:** run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in that terminal, then activate the environment.
